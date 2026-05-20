@@ -1,0 +1,13 @@
+/workspaces/Copilot_trial/FinCore.Services/bin/Debug/net10.0/FinCore.Services.deps.json
+/workspaces/Copilot_trial/FinCore.Services/bin/Debug/net10.0/FinCore.Services.dll
+/workspaces/Copilot_trial/FinCore.Services/bin/Debug/net10.0/FinCore.Services.pdb
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.csproj.AssemblyReference.cache
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.AssemblyInfoInputs.cache
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.AssemblyInfo.cs
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.csproj.CoreCompileInputs.cache
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.sourcelink.json
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.dll
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/refint/FinCore.Services.dll
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/FinCore.Services.pdb
+/workspaces/Copilot_trial/FinCore.Services/obj/Debug/net10.0/ref/FinCore.Services.dll
